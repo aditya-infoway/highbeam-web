@@ -1,0 +1,368 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: white;
+  overflow-x: hidden;
+   color: #000;
+  
+}
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+p {
+  font-weight: 400;
+}
+
+button, a {
+  font-weight: 500;
+}
+.swiper-slide {
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide:hover {
+  transform: translateY(-10px);
+}
+/* Add to your global CSS */
+.perspective-1000 {
+    perspective: 1000px;
+}
+
+.service-swiper .swiper-slide {
+    transition: all 0.3s ease;
+}
+
+.service-swiper .swiper-slide-active {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Custom scrollbar for the section */
+.space-y-16::-webkit-scrollbar {
+    width: 8px;
+}
+
+.space-y-16::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.space-y-16::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #dc2626, #ef4444);
+    border-radius: 10px;
+}
+
+.space-y-16::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #b91c1c, #dc2626);
+}
+
+/* * {
+  @apply font-sans  antialiased;
+} */
+/* Hide scrollbar but allow scroll */
+.hide-scrollbar {
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE & Edge */
+}
+.swiper-slide {
+  height: auto;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;                /* Chrome, Safari */
+}
+.icon-slider .swiper-slide {
+  width: auto !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-slider .swiper-slide img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+.brand-bar {
+  background: linear-gradient(90deg, #000 0%, #0b0b0b 100%);
+  /* Remove or change this line: */
+  /* border-radius: 9999px; */
+}
+
+/* Mobile: no border radius */
+@media (max-width: 639px) {
+  .brand-bar {
+   
+    width: calc(100% + 30px);     /* edge-to-edge look */
+    margin-left: -16px;
+    margin-right: -16px;
+    padding: 16px;
+  }
+}
+
+/* Tablet and above: full border radius */
+@media (min-width: 640px) {
+  
+}
+/* remove swiper default arrows */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  display: none;
+}
+
+/* arrow container */
+.custom-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background-color: #facc15;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 30;
+}
+
+/* hover effect */
+.custom-arrow:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* position arrows */
+.left-arrow {
+  left: -50px;
+}
+
+.right-arrow {
+  right: -50px;
+}
+
+/* center Font Awesome icon */
+.swiper-button-prev::before,
+.swiper-button-next::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 18px;
+  color: black;
+  line-height: 1;
+}
+
+/* icon glyphs */
+.swiper-button-prev::before {
+  content: "\f060"; /* fa-arrow-left */
+}
+
+.swiper-button-next::before {
+  content: "\f061"; /* fa-arrow-right */
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 10s linear infinite;
+}
+
+@media (max-width: 640px) {
+  .animate-scroll {
+    animation: scroll 12s linear infinite;
+  }
+}
+ @keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+.page-content {
+  padding-top: 100px; /* navbar height */
+  background:rgb(255, 253, 253);
+}
+
+
+
+
+nav {
+  background: black;
+  color: white;
+ 
+   position: absolute;
+}
+/* nav {
+  background: transparent;
+  color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+   position: absolute;
+} */
+/* MOBILE – ALL PAGES */
+
+/* CARD */
+.testimonial-card {
+  position: relative;
+  border-radius: 16px;      /* CARD ROUND */
+  background: #fff;
+  overflow: visible;
+  
+ 
+  border: 1px solid #e3ecfa;
+
+}
+
+/* CORNER BASE */
+.corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 3px solid #dc2626;
+  pointer-events: none;
+}
+
+/* TOP LEFT */
+
+
+/* TOP RIGHT */
+.corner.tr {
+  top: -3px;
+  right: -3px;
+  border-left: none;
+  border-bottom: none;
+  border-top-right-radius: 16px;
+}
+
+/* BOTTOM LEFT */
+.corner.bl {
+  bottom: -3px;
+  left: -3px;
+  border-right: none;
+  border-top: none;
+  border-bottom-left-radius: 16px;
+}
+
+/* BOTTOM RIGHT */
+
+
+/* TEXT STYLE */
+.tell-name {
+  text-align: center;
+  color: #dc2626;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.tell-text {
+  text-align: center;
+  color: #4b5563;
+  font-size: 14px;
+  margin-top: 12px;
+  line-height: 1.6;
+   transition: all 0.3s ease;
+}
+
+/* STARS */
+.tell-stars {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  color: #dc2626;
+  font-size: 16px;
+}
+@keyframes scale {
+  from { transform: scale(0.9); opacity: 0 }
+  to { transform: scale(1); opacity: 1 }
+}
+.animate-scale {
+  animation: scale 0.25s ease-out;
+}
+
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+} 
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
